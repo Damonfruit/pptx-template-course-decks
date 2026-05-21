@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPTX Template Course Decks"
+  short_description: "Reuse a real PPTX template for lecture deck generation"
+  default_prompt: "Use $pptx-template-course-decks to generate a new course deck from an existing PPTX teaching template."

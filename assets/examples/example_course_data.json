@@ -1,0 +1,42 @@
+{
+  "course": {
+    "title": "Example Course",
+    "subtitle": "Reusable lecture deck pack",
+    "school": "Example University",
+    "theme": {
+      "navy": "1F3A5F",
+      "blue": "2F6FA5",
+      "sand": "EDE6DA",
+      "orange": "E47A2E",
+      "ink": "1A1A1A",
+      "gray": "6B7280"
+    }
+  },
+  "lessons": [
+    {
+      "no": 1,
+      "title": "Course Introduction",
+      "subtitle": "Why this topic matters",
+      "objectives": ["Understand the course scope.", "Recognize common application scenarios."],
+      "key_points": ["course frame", "applications", "practical value"],
+      "difficult_points": ["positioning the course in the curriculum"],
+      "sections": [
+        {
+          "title": "1. Why this topic matters",
+          "bullets": ["Start from a real problem.", "Link the problem to available data."]
+        },
+        {
+          "title": "2. How the course is organized",
+          "bullets": ["Talk through the chapter arc.", "Show what students will do."]
+        },
+        {
+          "title": "3. Bridge to adjacent courses",
+          "bullets": ["Explain how it connects to prior knowledge.", "Show the application boundary."]
+        }
+      ],
+      "case": "A field-use scenario where the method is useful.",
+      "link": "Relate the course to another related subject or workflow.",
+      "homework": ["List three problems that fit the method.", "Write one sentence about the course boundary."]
+    }
+  ]
+}
