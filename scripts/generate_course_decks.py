@@ -326,7 +326,7 @@ def build_notes(lesson: dict, slide_texts: dict[int, list[str]]) -> dict[int, st
         body = "\n".join(
             t
             for t in texts[1:]
-            if t and t not in {"河南科技大学", "明德  博学  日新  笃行", str(slide_no)}
+        if t and t not in {"学校名称", "校训或页脚口号", str(slide_no)}
         )
         notes[slide_no] = (
             f"第{lesson['no']}讲：{lesson['title']}\n"
@@ -530,8 +530,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", required=True, help="Directory for generated PPTX files.")
     parser.add_argument("--course-name", help="Override course title shown in covers and headers.")
     parser.add_argument("--teacher", default="任课教师", help="Teacher name used on cover/core properties.")
-    parser.add_argument("--school", default="学校或学院", help="School or college name used on cover/footer.")
-    parser.add_argument("--motto", default="明德  博学  日新  笃行", help="Footer motto text.")
+    parser.add_argument("--school", default="学校名称", help="School or college name used on cover/footer.")
+    parser.add_argument("--motto", default="校训或页脚口号", help="Footer motto text.")
     parser.add_argument("--slide-count", type=int, default=15, help="Number of kept slides from the source template.")
     parser.add_argument("--template-copy-name", default="source-template.pptx", help="Filename for the copied source template in the output _template_source folder.")
     return parser.parse_args()
